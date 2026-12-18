@@ -6,6 +6,8 @@
 
 using namespace std;
 
+// Цей коментар створено для комміту - щоб створити зміни і все
+
 int main() {
     SetConsoleOutputCP(65001);
     SetConsoleCP(65001);

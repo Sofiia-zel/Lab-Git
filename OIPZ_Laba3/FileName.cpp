@@ -44,13 +44,11 @@ int main() {
             }
         }
         else {
-            //Считывание параметров из файла input.txt
             readParametersFromFile("input.txt", a, b, h, n);
             cout << "Зчитано параметри з файлу: a = " << a << ", b = " << b
                 << ", h = " << h << ", n = " << n << "\n";
         }
 
-        // Валідація отриманих параметрів
         validateInput(a, b, h, n);
 
         int saveChoice = 0;
@@ -59,7 +57,6 @@ int main() {
             throw invalid_argument("Помилка: некоректний вибір режиму збереження (очікується 0 або 1).");
         }
 
-        //розрахунок статистики та виведення результатів
         processAndOutput(a, b, h, n, saveChoice == 1);
     }
     catch (const exception& ex) {
